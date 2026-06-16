@@ -1,10 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { FaInstagram, FaFacebookF, FaWhatsapp } from "react-icons/fa";
-import { FiMail } from "react-icons/fi";
+import { FiMail, FiPhone } from "react-icons/fi";
 
 export function Footer() {
-  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "7017379969";
+  const whatsappNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
   const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL || "organicherbsandhoney@gmail.com";
 
   return (
@@ -116,6 +116,25 @@ export function Footer() {
                 Chat on WhatsApp
               </a>
             </div>
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+  <FiPhone className="h-4 w-4" />
+  <a
+    href="tel:+919719973888"
+    className="hover:text-primary transition"
+  >
+    +91 9719973888
+  </a>
+</div>
+
+<div className="flex items-center gap-2 text-sm text-muted-foreground">
+  <FiPhone className="h-4 w-4" />
+  <a
+    href="tel:+919897026222"
+    className="hover:text-primary transition"
+  >
+    +91 9897026222
+  </a>
+</div>
           </div>
 
         </div>
